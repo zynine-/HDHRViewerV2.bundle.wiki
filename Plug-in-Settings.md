@@ -89,7 +89,7 @@ Match XMLTV by channel name or number. Useful if channel name or number is diffe
 - hdhomerun, name
 - hdhomerun, number
 
-## name/number
+**name/number**
 Store channel logos in Contents\Resources folder. Best to use square 256×256 image.
 Remove non-alphanumerical characters except “-“,”_” and “.”. Case sensitive depending on OS.
 
