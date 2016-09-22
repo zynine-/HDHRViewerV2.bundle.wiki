@@ -14,10 +14,10 @@
 
 ### 1
 
-Android.xml profile replaced.
+PMS 0.9.17.x and above with Android devices without AC3 code, AAC codec doesn't seem to decode AC3 codec. Android.xml profile was editing and AAC was replaced with MP3.
 <https://github.com/zynine-/PlexDeinterlaceProfiles>
 
 ### 2
 
-Disable HTML5
+Disable HTML5 player in Plex/Web Settings
 
