@@ -21,6 +21,7 @@
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
 | Firefox + HTML5 (Win10) | PMS 1.1.4 (Win10) | [\[2\]](#2) | *[zynine](http://github.com/zynine-)*
+| Plex 4.4 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[4\]](#4) | *[zynine](http://github.com/zynine-)*
 
 
 ## Special Notes
@@ -41,3 +42,7 @@ Disable HTML5 player in Plex/Web Settings
 ### 3
 
 Slow loading time with video quality is set too low
+
+### 4
+
+iOS Client issue, tempfix in HDHR ViewerV2 0.8.1
