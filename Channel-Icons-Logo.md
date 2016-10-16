@@ -3,10 +3,10 @@
 Starting with version 0.9.0, plugin scans for icons based on this sequence:
 * Program Icon (HDhomeRun/RestAPI/XMLTV)
 * Channel Icon (HDhomeRun/RestAPI/XMLTV)
-* _Channel-Name_.png (Plug-in Resources Folder)
-* logo-_Channel-Name_.png (Plug-in Resources Folder)
-* _Channel.Number_.png (Plug-in Resources Folder)
-* logo-_Channel.Number_.png (Plug-in Resources Folder)
+* _Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+* logo-_Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+* _Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+* logo-_Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 
 # 0.06 to 0.8.x
 
