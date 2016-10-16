@@ -6,7 +6,19 @@ There are multiple options for channel logo
 - hdhomerun, name
 - hdhomerun, number
 
-# name
+# 0.9.0 and above
+
+Starting with version 0.9.0, plugin scans for icons based on this sequence:
+* Program Icon (HDhomeRun/RestAPI/XMLTV)
+* Channel Icon (HDhomeRun/RestAPI/XMLTV)
+* _Channel-Name_.png (Plug-in Resources Folder)
+* logo-_Channel-Name_.png (Plug-in Resources Folder)
+* _Channel.Number_.png (Plug-in Resources Folder)
+* logo-_Channel.Number_.png (Plug-in Resources Folder)
+
+# 0.06 to 0.8.x
+
+## name
 
 Channel icon/logo are matched to png files in Plug-in Resources folder with the following format:
 >  logo-_Channel-Name_.png
@@ -15,15 +27,15 @@ Permitted characters are – (dash), _ (underscore) and . (dot). Another other c
 > My Channel -X.GFD%$#/a? = logo-MyChannel-X.GFDa.png
 
 
-# number
+## number
 
 Channel icon/logo are matched to png files in Plug-in Resources folder with the following format:
 >  logo-_Channel-Number_.png
 
-# restapi, name/number
+## restapi, name/number
 
 Use with XMLTV Mode = restapi with Channel-Guide-App. Use with zap2xml -I option. Name/Number are backup option if no image is found.
 
-# hdhomerun, name/number
+## hdhomerun, name/number
 
 Use with XMLTV Mode = hdhomerun. Name/Number are backup option if no image is found.
