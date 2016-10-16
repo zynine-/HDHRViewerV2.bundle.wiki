@@ -1,11 +1,3 @@
-There are multiple options for channel logo
-- name
-- number
-- restapi, name
-- restapi, number
-- hdhomerun, name
-- hdhomerun, number
-
 # 0.9.0 and above
 
 Starting with version 0.9.0, plugin scans for icons based on this sequence:
@@ -17,6 +9,14 @@ Starting with version 0.9.0, plugin scans for icons based on this sequence:
 * logo-_Channel.Number_.png (Plug-in Resources Folder)
 
 # 0.06 to 0.8.x
+
+There are multiple options for channel logo
+- name
+- number
+- restapi, name
+- restapi, number
+- hdhomerun, name
+- hdhomerun, number
 
 ## name
 
