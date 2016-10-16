@@ -1,10 +1,11 @@
 ## Table of Contents
+- [How to add multiple tuners?](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#how-to-add-multiple-tuners)
 - [Where is the Plug-in Resources Folder?](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder)
 
 ## How to add multiple tuners?
 
-With v0.9.0, tuners are automatically discovered, however you can manually specify the tuners. Field is space delimited
-> 192.168.1.111 192.168.1.121 192.168.1.136
+With v0.9.0, tuners are automatically discovered, however you can manually specify the tuners. Field is space delimited. Eg:
+> 192.168.1.111 192.168.1.121 192.168.1.136.
 
 ## Where is the Plug-in Resources Folder?
 
