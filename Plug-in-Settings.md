@@ -4,7 +4,7 @@ Enter the HDHomeRun IP address. It is recommended to set a static IP address for
 
 You can set a static IP for your homerun device by configuring DHCP Static Leases in your router. If you do not have this option, increasing the Client Lease Time to a large number. Refer to your Router’s Manual.
 
-## 0.9.0 +
+## version 0.9.0 +
 Set it to auto to let HDHR Viewer 2 automatically discover the tuners.
 > auto
 
@@ -13,7 +13,7 @@ You can manually specify multiple tuners. Field is space delimited.
 
 #Tuner Preference
 
-Depreciated in Version 0.9.0+
+## up to version 0.8.x
 
 **Default option/recommended:** auto
 
@@ -26,8 +26,6 @@ Depreciated in Version 0.9.0+
 Leave this at auto...
 
 #XMLTV Mode
-
-Version 0.9.0: **disable** applies to all tuners. **RestAPI** and **file** only applies to Manual Tuners (Tuner listed in HDHomeRun IP)
 
 **Option**
 
@@ -50,6 +48,10 @@ Version 0.9.0: **disable** applies to all tuners. **RestAPI** and **file** only 
 **Additional Recommended Settings**
 * **XMLTV Match by channel:** number
 * **Channel Logo match by channel:** hdhomerun, number
+
+##version 0.9.0 +
+
+**disable** applies to all tuners. **RestAPI** and **file** only applies to Manual Tuners (Tuner listed in HDHomeRun IP)
  
 #XMLTV File Location
 
@@ -90,7 +92,7 @@ Match XMLTV by channel name or number. Useful if channel name or number is diffe
 
 #Channel Logo match by channel
 
-Depreciated in Version 0.9.0
+## version 0.05 to 0.8.0
 
 **Default option:** name
 
