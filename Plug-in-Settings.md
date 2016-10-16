@@ -4,6 +4,13 @@ Enter the HDHomeRun IP address. It is recommended to set a static IP address for
 
 You can set a static IP for your homerun device by configuring DHCP Static Leases in your router. If you do not have this option, increasing the Client Lease Time to a large number. Refer to your Router’s Manual.
 
+## 0.9.0 +
+Set it to auto to let HDHR Viewer 2 automatically discover the tuners.
+> auto
+
+You can manually specify multiple tuners. Field is space delimited.
+> 192.168.1.111 192.168.1.122
+
 #Tuner Preference
 
 Depreciated in Version 0.9.0+
