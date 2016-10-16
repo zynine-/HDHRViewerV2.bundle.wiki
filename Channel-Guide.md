@@ -3,6 +3,8 @@ There are 3 options for setting up Channel Guide:
 - [Option 2 - File](#option-2---file)
 - [Option 3 - Restapi / Channel-Guide-App](#option-3---restapi)
 
+With version 0.9.0, all automatically discovered tuners are using **hdhomerun** if XMLTV Mode is set to **restapi**, **file** or **hdhomerun**. Manually added tuners will follow the settings defined.
+
 # Options
 
 ## Option 1 - HDHomeRun
