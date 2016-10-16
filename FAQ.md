@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Where is the Plug-in Resources Folder?](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/_new#where-is-the-plug-in-resources-folder)
+- [Where is the Plug-in Resources Folder?](https://github.com/zynine-/HDHRViewerV2.bundle/wiki#where-is-the-plug-in-resources-folder)
 
 ## Where is the Plug-in Resources Folder?
 
