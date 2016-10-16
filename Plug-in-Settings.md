@@ -6,6 +6,8 @@ You can set a static IP for your homerun device by configuring DHCP Static Lease
 
 #Tuner Preference
 
+Depreciated in Version 0.9.0+
+
 **Default option/recommended:** auto
 
 **Options**
@@ -17,6 +19,8 @@ You can set a static IP for your homerun device by configuring DHCP Static Lease
 Leave this at auto...
 
 #XMLTV Mode
+
+Version 0.9.0: **disable** applies to all tuners. **RestAPI** and **file** only applies to Manual Tuners (Tuner listed in HDHomeRun IP)
 
 **Option**
 
@@ -78,6 +82,8 @@ Maximum number of listing per channel.
 Match XMLTV by channel name or number. Useful if channel name or number is different from lineup.xml.
 
 #Channel Logo match by channel
+
+Depreciated in Version 0.9.0
 
 **Default option:** name
 
