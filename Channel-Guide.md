@@ -47,7 +47,20 @@ Requires zap2xml or mc2xml, running as scheduled task.
 # Generating XMLTV [in progress]
 ## zap2xml
 
-1. Download the latest [zap2xml](http://zap2xml.awardspace.info/)
+Refer to zap2xml site, generate the smallest file possible (2 day, favorites only, etc..)
+
+###Windows examples:
+zap2it account (-u user -p pass); 2 day limit (-d 2); program icons (-I)
+> zap2xml -u my@email.com -p mypassword -d 2 -I
+
+tvguide.com account (-u user -p pass -z); 2 day limit (-d 2); program icons (-I)
+> zap2xml -u my@email.com -p mypassword -z -d 2 -I
+
+no account, from zap2it with manually identified lineupID (-Y PC:01851) and zipcode (-Z 01851), 2 day limit (-d 2); program icons (-I)
+> zap2xml -Y PC:01851 -Z 01851 -d 2 -I
+
+###Perl example:
+> perl zap2xml.pl -u my@email.com -p mypassword -d 2 -I
 
 ## mc2xml
 
