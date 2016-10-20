@@ -15,8 +15,14 @@ Run install scripts included. (Limited OS)
 ### 0.9.x and above:
 Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**.
 
-### Up to 0.8.x:
-Supports only 1 tuner, and tuner IP address have to be manually specified in settings.
+For full automatic discover (requires internet connection). Set **HDHomeRun IP:**
+>auto
 
-**HDHomeRun IP**:
+Example of manual discover + multiple tuner + automatic discovery. Set **HDHomeRun IP:**
+>192.168.1.111 192.168.1.112 192.168.1.113
+
+
+
+### Up to 0.8.x:
+Supports only 1 tuner, and tuner IP address have to be manually specified in settings. Set **HDHomeRun IP:**
 > 192.168.1.111
