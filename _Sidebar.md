@@ -1,2 +1,2 @@
 Getting Started
-* Download and Install
+* Installation
