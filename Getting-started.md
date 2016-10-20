@@ -1,6 +1,6 @@
 ## Installation
 ### Method 1 : Unsupported AppStore V2 (UAS V2)
-This is the best method, by installing **UAS V2**, **HDHR Viewer 2** can be updated easily through the **UAS V2** interface.
+This is the best method. By installing **UAS V2**, **HDHR Viewer 2** can be updated easily through the **UAS V2** web interface.
 **UAS V2** is available at <https://forums.plex.tv/discussion/202282/unsupported-appstore-v2-as-in-totally-unsupported/p1>
 
 ### Method 2 : Manual Installation
@@ -12,7 +12,7 @@ Run install scripts included. (Limited OS)
 
 ## Initial Plug-in Settings/Preferences
 
-Most Plex clients can't access the Plug-in Settings/Preferences. Use Plex/Web to configure it.
+Most Plex clients can't access the Plug-in Settings/Preferences. Use **Plex/Web** to configure it.
 
 ### 0.9.x and above:
 Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
