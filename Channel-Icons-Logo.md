@@ -1,12 +1,15 @@
 # 0.9.0 and above
 
 Starting with version 0.9.0, plugin scans for icons based on this sequence:
-* Program Icon (HDhomeRun/RestAPI/XMLTV)
-* Channel Icon (HDhomeRun/RestAPI/XMLTV)
+* Program Icon (HDHomeRun/RestAPI/XMLTV)
+* Channel Icon (HDHomeRun/RestAPI/XMLTV)
 * _Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 * logo-_Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 * _Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 * logo-_Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+
+## Note: RestAPI/Channel-Guide-App and XMLTV
+If using zap2xml, make sure you are using the **-I** (capital **i**, not **L**) option.
 
 # 0.06 to 0.8.x
 
