@@ -3,7 +3,7 @@ There are 3 options for setting up Channel Guide:
 - [Option 2 - File](#option-2---file)
 - [Option 3 - Restapi / Channel-Guide-App](#option-3---restapi)
 
-Version 0.9.x and above, all automatically discovered tuners are using **hdhomerun** even if **XMLTV Mode** setting is set to **restapi**, **file** or **hdhomerun**. Manually specifiec tuners will follow the Plug-In settings.
+Version 0.9.x and above, all automatically discovered tuners will use **hdhomerun** mode by default if **XMLTV Mode** setting is not set to **disabled**. Manually specifiec tuners will follow the Plug-In settings.
 
 # Options
 
@@ -11,16 +11,18 @@ Version 0.9.x and above, all automatically discovered tuners are using **hdhomer
 
 **Difficulty:** Easy
 
+Just set XMLTV Mode to **HDHomeRun**.
+
 ### Plug-in settings
 - **XMLTV Mode** = hdhomerun
-- **XMLTV Match by channel** = number 
-- **Channel Logo match by** = hdhomerun, number
+- **XMLTV Match by channel** = number (not used in 0.9.x and above, internally set to number.)
+- **Channel Logo match by** = hdhomerun, number (not used in 0.9.x, automatic priority)
 
 ## Option 2 - File
 
 **Difficulty:** Medium-Hard
 
-Requires zap2xml or mc2xml, running as scheduled task.
+Requires zap2xml or mc2xml. Create the smallest file possible for 2 days worth of data. The smaller the file, the faster the script runs.
 
 ### General steps
 1. Generate XMLTV.xml with zap2xml or mc2xml. Set it as scheduled task.
@@ -45,9 +47,12 @@ Requires zap2xml or mc2xml, running as scheduled task.
 
 
 # Generating XMLTV [in progress]
+
+There are 2 main methods of generating XMLTV to use with **restapi/Channel-Guide-App** or **File** mode. 
+
 ## zap2xml
 
-Refer to zap2xml site, generate the smallest file possible (2 day, favorites only, etc..)
+Refer to [zap2xml](http://zap2xml.awardspace.info/) site, generate the smallest file possible (2 day, favorites only, etc..)
 
 ###Windows examples:
 zap2it account (-u user -p pass); 2 day limit (-d 2); program icons (-I)
@@ -62,7 +67,7 @@ no account, from zap2it with manually identified lineupID (-Y PC:01851) and zipc
 ###Perl example:
 > perl zap2xml.pl -u my@email.com -p mypassword -d 2 -I
 
-## mc2xml
+## mc2xml (inprogroress)
 
 1. Download the latest [mc2xml](http://mc2xml.hosterbox.net/)
 
