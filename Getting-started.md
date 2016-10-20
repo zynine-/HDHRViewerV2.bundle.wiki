@@ -13,7 +13,7 @@ Run install scripts included. (Limited OS)
 ## Plug-in Initial Settings
 
 ### 0.9.x and above:
-Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**.
+Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
 
 For full automatic discover (requires internet connection). Set **HDHomeRun IP:**
 >auto
