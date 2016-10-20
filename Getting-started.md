@@ -10,7 +10,9 @@ Copy **HDHRViewerV2.bundle** to Plex Plug-in Directory.
 ### Method 3 : Scripts
 Run install scripts included. (Limited OS)
 
-## Plug-in Initial Settings
+## Initial Plug-in Settings/Preferences
+
+Most Plex clients can't access the Plug-in Settings/Preferences. Use Plex/Web to configure it.
 
 ### 0.9.x and above:
 Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
