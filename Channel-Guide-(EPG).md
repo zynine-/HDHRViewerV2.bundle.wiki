@@ -56,17 +56,30 @@ There are 2 main methods of generating XMLTV to use with **restapi/Channel-Guide
 
 To get channel icons (**-I**), use capital **i**, not lower case **L**.
 
-###Windows examples:
-zap2it account (-u user -p pass); 2 day limit (-d 2); program icons (-I)
+### Example 1 (Windows)
+* **zap2it account:** -u _my@email.com_ -p _mypassword_
+* **2 day limit:** -d 2
+* **program icons:** -I
+
 > zap2xml -u my@email.com -p mypassword -d 2 -I
 
-tvguide.com account (-u user -p pass -z); 2 day limit (-d 2); program icons (-I)
-> zap2xml -u my@email.com -p mypassword -z -d 2 -I
+### Example 2 (Windows)
+* **tvguide.com account:** -z -u _my@email.com_ -p _mypassword_
+* **2 day limit:** -d 2
+* **program icons:** -I
 
-no account, from zap2it with manually identified lineupID (-Y PC:01851) and zipcode (-Z 01851), 2 day limit (-d 2); program icons (-I)
+> zap2xml -z -u my@email.com -p mypassword -d 2 -I
+
+### Example 3 (Windows)
+* **No account**
+* **Manual lineup ID:** -Y _PC:01851_
+* **Zipcode:** -Z _01851_
+* **2 day limit:** -d 2
+* **program icons:** -I
+
 > zap2xml -Y PC:01851 -Z 01851 -d 2 -I
 
-###Perl example:
+### Example 4 (Perl)
 > perl zap2xml.pl -u my@email.com -p mypassword -d 2 -I
 
 ## mc2xml
