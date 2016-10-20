@@ -48,11 +48,13 @@ Requires zap2xml or mc2xml. Create the smallest file possible for 2 days worth o
 
 # Generating XMLTV [in progress]
 
-There are 2 main methods of generating XMLTV to use with **restapi/Channel-Guide-App** or **File** mode. 
+There are 2 main methods of generating XMLTV to use with **restapi/Channel-Guide-App** or **File** mode. If using **File** mode, download not more than 2 days of data, and schedule the script/task everyday.
 
 ## zap2xml
 
-Refer to [zap2xml](http://zap2xml.awardspace.info/) site, generate the smallest file possible (2 day, favorites only, etc..)
+<http://zap2xml.awardspace.info/>
+
+To get channel icons (**-I**), use capital **i**, not lower case **L**.
 
 ###Windows examples:
 zap2it account (-u user -p pass); 2 day limit (-d 2); program icons (-I)
@@ -70,6 +72,18 @@ no account, from zap2it with manually identified lineupID (-Y PC:01851) and zipc
 ## mc2xml
 <http://mc2xml.hosterbox.net/>
 
-Donation version of mc2xml supports Microsoft's MCE 7+ service. No guide available here as I do not have this version.
+**Platform:** Windows, Linux, OSX
+
+mc2xml supports many different service provider:
+* **Microsoft media center legacy:** free but expired
+* **Metabroadcast ATLAS:** UK only, free
+* **Rovi Cloud:** subscription, 30 day available
+* **Perc Data:** subscription, 7 day trial
+* **Schedules Direct:** subscription, 7 day trial
+* **TitanTV:** US only, free
+* **TVMedia XMLTV:** subscription, 14 day trial
+* **Microsoft media center Win7+:** Donate version of mc2xml
+
+Go to mc2xml for more info.
 
 # Scheduled Task [in progress]
