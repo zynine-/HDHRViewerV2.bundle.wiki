@@ -1,3 +1,8 @@
+Not all clients have access to plugin settings/preferences.
+
+Clients that can't access settings/preferences:
+> Plex for iOS, Plex for Roku
+
 #HDHomeRun IP
 
 Enter the HDHomeRun IP address. It is recommended to set a static IP address for the HDHomeRun device.
