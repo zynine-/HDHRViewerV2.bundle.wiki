@@ -1,2 +1,2 @@
-* Getting Started
-* * TEst
+Getting Started
+* Download and Install
