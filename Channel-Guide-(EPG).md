@@ -67,8 +67,9 @@ no account, from zap2it with manually identified lineupID (-Y PC:01851) and zipc
 ###Perl example:
 > perl zap2xml.pl -u my@email.com -p mypassword -d 2 -I
 
-## mc2xml (inprogroress)
+## mc2xml
+<http://mc2xml.hosterbox.net/>
 
-1. Download the latest [mc2xml](http://mc2xml.hosterbox.net/)
+Donation version of mc2xml supports Microsoft's MCE 7+ service. No guide available here as I do not have this version.
 
 # Scheduled Task [in progress]
