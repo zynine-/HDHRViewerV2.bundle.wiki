@@ -1,4 +1,5 @@
-## Installation
+#Getting Started
+## 1. Installation
 ### Method 1 : Unsupported AppStore V2 (UAS V2)
 This is the best method. **HDHR Viewer 2** can be updated easily through the **UAS V2** interface.
 **UAS V2** is available at <https://forums.plex.tv/discussion/202282/unsupported-appstore-v2-as-in-totally-unsupported/p1>
@@ -10,7 +11,7 @@ Copy **HDHRViewerV2.bundle** to Plex Plug-in Directory.
 ### Method 3 : Scripts
 Run install scripts included. (Limited OS)
 
-## Initial Plug-in Settings/Preferences
+## 2. Initial Plug-in Settings/Preferences
 
 Most Plex clients can't access the Plug-in Settings/Preferences. Use Plex/Web to configure it.
 
