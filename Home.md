@@ -30,13 +30,30 @@ Supports only 1 tuner, and tuner IP address have to be manually specified in set
 
 ## 3. Generate required codec (PMS 0.9.17.x and above.)
 
-Since Plex Media Server 0.9.17.x and above, there was a change in the Plex transcoder which caused playback issue on most clients for first time users. To fix this problem, download a short clip from your HDHomeRun device, and add it to your PMS library, and play it. Now try using the **HDHR Viewer 2** again. Refer to <https://github.com/zynine-/HDHRViewerV2.bundle/issues/23> for more detailed steps.
+Since Plex Media Server 0.9.17.x and above, there was a change in the Plex transcoder which caused playback issue on most clients for first time users. To fix this problem, download a short clip from your HDHomeRun device, and add it to your PMS library, and play it. Now try using the **HDHR Viewer 2** again.
+
+### 1. Download a short clip from your HDHomeRun tuner.
+Download a short clip from your HDHomeRun device using your web browser:
+
+>http://{tuner_ip}:5004/auto/v{channel.number}?duration={time_in_seconds}
+
+Example (tuner_ip=192.168.1.111; channel=2.1; duration=5 seconds):
+
+>http://192.168.1.111:5004/auto/v2.1?duration=5
+
+### 2. Add to Plex Library
+
+Add the videos to your **Movies** or **Home Videos** library.
+
+### 3. Play the added video
+
+Play the video and it should generate the required AC3 codec.
+
+### 4. Now try using the plug-in.
+
+Go to **HDHR Viewer 2**, and try playing a video stream.
 
 ## Common Issues and Resolution
-
-### Plex Media Server (PMS) 0.9.17.x and above
-
-
 
 ### Android devices
 Certain android devices will have issue with playback. This is due to **Plex Media Server (PMS)** not transcoding the **ac3** audio stream to **aac** properly. You can try to change the audio codec listed **Android.xml** profile in PMS Resources folder from **aac** to **mp3**.
