@@ -1,4 +1,4 @@
-Not all clients have access to plugin settings/preferences. I usually use Plex/Web to set the settings/preferences.
+Not all clients have access to plugin settings/preferences. I usually use ***Plex/Web*** to set the settings/preferences.
 
 Clients that can't access settings/preferences:
 - Plex for iOS
