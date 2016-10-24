@@ -18,15 +18,18 @@ Most Plex clients can't access the Plug-in Settings/Preferences. Use Plex/Web to
 ### 0.9.x and above:
 Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
 
-For full automatic discover (requires internet connection). Set **HDHomeRun IP:**
->auto
+For full automatic discover (requires internet connection). 
 
-Example of manual discover + multiple tuner + automatic discovery. Set **HDHomeRun IP:**
->192.168.1.111 192.168.1.112 192.168.1.113
+Set **HDHomeRun IP:** `auto`
+
+Example of manual discover + multiple tuner + automatic discovery. 
+
+Set **HDHomeRun IP:** `192.168.1.111 192.168.1.112 192.168.1.113`
 
 ### Up to 0.8.x:
-Supports only 1 tuner, and tuner IP address have to be manually specified in settings. Set **HDHomeRun IP:**
-> 192.168.1.111
+Supports only 1 tuner, and tuner IP address have to be manually specified in settings. 
+
+Set **HDHomeRun IP:** `192.168.1.111`
 
 ## 3. Generate required codec (PMS 0.9.17.x and above.)
 
@@ -35,11 +38,11 @@ Since Plex Media Server 0.9.17.x and above, there was a change in the Plex trans
 ### 1. Download a short clip from your HDHomeRun tuner.
 Download a short clip from your HDHomeRun device using your web browser:
 
->http://{tuner_ip}:5004/auto/v{channel.number}?duration={time_in_seconds}
+`http://{tuner_ip}:5004/auto/v{channel.number}?duration={time_in_seconds}`
 
 Example (tuner_ip=192.168.1.111; channel=2.1; duration=5 seconds):
 
->http://192.168.1.111:5004/auto/v2.1?duration=5
+`http://192.168.1.111:5004/auto/v2.1?duration=5`
 
 ### 2. Add to Plex Library
 
