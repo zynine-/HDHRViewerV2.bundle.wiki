@@ -5,3 +5,6 @@ Minimum firmware: 20150826
 
 ## Custom tuner name with host names
 Customize Tuner Name by using ***hosts*** file method.
+
+## Deinterlace stream from HDTC-2US
+If you don't need 1080p resolution, setting Pre-transcode to **mobile**, will force HDTC-2US streams to progressive instead of interlaced.
