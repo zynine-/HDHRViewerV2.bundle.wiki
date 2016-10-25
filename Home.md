@@ -1,5 +1,6 @@
 #Getting Started
-## 1. Installation
+
+## **1. Installation**
 ### Method 1 : Unsupported AppStore V2 (UAS V2)
 This is the best method. **HDHR Viewer 2** can be updated easily through the **UAS V2** interface.
 **UAS V2** is available at <https://forums.plex.tv/discussion/202282/unsupported-appstore-v2-as-in-totally-unsupported/p1>
@@ -10,6 +11,8 @@ Copy **HDHRViewerV2.bundle** to Plex Plug-in Directory.
 
 ### Method 3 : Scripts
 Run install scripts included. (Limited OS)
+
+***
 
 ## 2. Initial Plug-in Settings/Preferences
 
@@ -31,7 +34,9 @@ Supports only 1 tuner, and tuner IP address have to be manually specified in set
 
 Set **HDHomeRun IP:** `192.168.1.111`
 
-## 3. Generate required codec (PMS 0.9.17.x and above.)
+***
+
+## 3. Generate required AC3 codec (PMS 0.9.17.x and above.)
 
 Since Plex Media Server 0.9.17.x and above, there was a change in the Plex transcoder which caused playback issue on most clients for first time users. To fix this problem, download a short clip from your HDHomeRun device, and add it to your PMS library, and play it. Now try using the **HDHR Viewer 2** again.
 
@@ -55,6 +60,8 @@ Play the video and it should generate the required AC3 codec.
 ### 4. Now try using the plug-in.
 
 Go to **HDHR Viewer 2**, and try playing a video stream.
+
+***
 
 ## Common Issues and Resolution
 
