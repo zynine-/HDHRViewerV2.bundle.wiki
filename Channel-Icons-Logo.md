@@ -42,3 +42,21 @@ Use with XMLTV Mode = restapi with Channel-Guide-App. Use with zap2xml -I option
 ## hdhomerun, name/number
 
 Use with XMLTV Mode = hdhomerun. Name/Number are backup option if no image is found.
+
+***
+
+# Location of HDHRViewerV2.bundle Resources Folder
+
+###Windows
+
+`%LOCALAPPDATA%\Plex Media Server\Plug-ins\HDHRViewerV2.bundle\Contents\Resources\`
+
+###OSX
+
+`~/Library/Application Support/Plex Media Server/Plug-ins/HDHRViewerV2.bundle/Contents/Resources`
+
+###Linux
+
+`$PLEX_HOME/Library/Application Support/Plex Media Server/Plug-ins/HDHRViewerV2.bundle/Contents/Resources`
+
+source: https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-
