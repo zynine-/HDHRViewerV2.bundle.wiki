@@ -8,6 +8,15 @@ Starting with version 0.9.0, plugin scans for icons based on this sequence:
 * _Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 * logo-_Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 
+**Example:**
+Channel Number = `2.1`
+Channel Name = `WGBH-HD`
+If Program/Channel icon not available via EPG, plug-in looks for these files in this order: `WGBH-HD.png`, `logo-WGBH-HD.png`, `2.1.png`, `logo-2.1.png`
+
+Permitted characters are – (dash), _ (underscore) and . (dot). Another other characters removed.
+
+**Example:** `My - Channel Name` becomes `My-ChannelName.png`
+
 ## Note: RestAPI/Channel-Guide-App and XMLTV
 If using zap2xml, make sure you are using the **-I** (capital **i**, not **L**) option.
 
