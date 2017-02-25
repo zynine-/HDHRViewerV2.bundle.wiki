@@ -21,6 +21,7 @@
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
 | Firefox + HTML5 (Win10) | PMS 1.1.4 (Win10) | [\[2\]](#2) | *[zynine](http://github.com/zynine-)*
+| Firefox (Ubuntu64 16.04) | PMS 1.4.2 (Win10) |  | *[zynine](http://github.com/zynine-)*
 | Plex 4.4 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[4\]](#4) | *[zynine](http://github.com/zynine-)*
 
 
