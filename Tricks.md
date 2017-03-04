@@ -1,5 +1,9 @@
 ## Faster 'All Channels' loading
-Enable faster 'All Channels' loading by disabling channels not needed, directly from tuner ***Channel Lineup*** webpage (http://{tuner_ip}/lineup.html)
+Enable faster 'All Channels' loading by disabling channels that are not needed, directly from tuner ***Channel Lineup*** webpage (http://{tuner_ip}/lineup.html).
+
+Click on the **Star Icon** until it turns into a **Red X**
+
+![](https://raw.githubusercontent.com/zynine-/img/master/HDHomeRun_disable_channel.PNG)
 
 Minimum firmware: 20150826
 
