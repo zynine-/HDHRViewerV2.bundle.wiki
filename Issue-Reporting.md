@@ -15,3 +15,6 @@ If streaming issue:
 * Are you trying to stream locally on your network, or remotely?
 * What are you Player Online Streaming Quality?
 * Have you tried other Streaming Quality like Original or 4 Mbps 720p?
+
+Optional for streaming:
+* A 5 second video clip of affected channel.
