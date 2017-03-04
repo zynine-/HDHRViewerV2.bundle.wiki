@@ -1,12 +1,18 @@
 # 0.9.0 and above
 
 Starting with version 0.9.0, plugin scans for icons based on this sequence:
-* Program Icon (HDHomeRun/RestAPI/XMLTV)
-* Channel Icon (HDHomeRun/RestAPI/XMLTV)
-* _Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
-* logo-_Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
-* _Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
-* logo-_Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+
+1. Program Icon (HDHomeRun/RestAPI/XMLTV)
+
+2. Channel Icon (HDHomeRun/RestAPI/XMLTV)
+
+3. _Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+
+4. logo-_Channel-Name_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+
+5. _Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
+
+6. logo-_Channel.Number_.png ([Plug-in Resources Folder](https://github.com/zynine-/HDHRViewerV2.bundle/wiki/FAQ#where-is-the-plug-in-resources-folder))
 
 **Example:**
 Channel Number = `2.1`
