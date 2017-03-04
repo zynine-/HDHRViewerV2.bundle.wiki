@@ -5,7 +5,7 @@ Click on the **Star Icon** until it turns into a **Red X**
 
 ![](https://raw.githubusercontent.com/zynine-/img/master/HDHomeRun_disable_channel.PNG)
 
-Minimum firmware: 20150826
+HDHomeRun Minimum firmware: 20150826
 
 ## Custom tuner name with host names
 Customize Tuner Name by using ***hosts*** file method.
