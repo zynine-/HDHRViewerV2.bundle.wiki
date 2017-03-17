@@ -4,6 +4,18 @@ Clients that can't access settings/preferences:
 - Plex for iOS
 - Plex for Roku
 
+# Table of Content
+
+- [HDHomeRun IP](#HDHomeRun-IP)
+- [XMLTV Mode (Manual Tuners Only)](#XMLTV-Mode-Manual-Tuners-Only-)
+- [XMLTV API URL](#XMLTV-API-URL)
+- [XMLTV Max Listing per channel](#XMLTV-Max-Listing-per-channel)
+- [XMLTV Match by channel](#XMLTV-Match-by-channel)
+- [Pre-Transcode (HDTC-2US only)](#Pre-Transcode-HDTC-2US-only)
+- [VideoCodec Rule/Override](#VideoCodec-RuleOverride)
+- [AudioCodec Rule/Override](#AudioCodec-RuleOverride)
+
+
 # HDHomeRun IP
 
 Enter the HDHomeRun IP address. It is recommended to set a static IP address for the HDHomeRun device.
@@ -89,4 +101,8 @@ Match XMLTV by channel name or number. Useful if channel name or number is diffe
 - **internet480** - H.264 480p (progressive)
 - **internet360** - H.264 360p (progressive)
 - **internet240** - H.264 240p (progressive)
+
+# VideoCodec Rule/Override
+
+# AudioCodec Rule/Override
 
