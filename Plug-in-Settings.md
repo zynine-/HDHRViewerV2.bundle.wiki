@@ -4,7 +4,7 @@ Clients that can't access settings/preferences:
 - Plex for iOS
 - Plex for Roku
 
-# Table of Content
+# Table of Contents
 
 - [HDHomeRun IP](#hdhomerun-ip)
 - [XMLTV Mode (Manual Tuners Only)](#xmltv-mode-manual-tuners-only)
@@ -28,6 +28,8 @@ Set it to auto to let HDHR Viewer 2 automatically discover the tuners.
 You can manually specify multiple tuners. Field is space delimited.
 > 192.168.1.111 192.168.1.122
 
+Back to [Table of Contents](table-of-contents)
+
 # XMLTV Mode (Manual Tuners Only)
 
 **Option**
@@ -49,6 +51,8 @@ You can manually specify multiple tuners. Field is space delimited.
   Automatically pulls 4hr of guide data from SiliconDust server/service. May require latest HDHomeRun firmware. May not support all regions.
 
 **disable** applies to all tuners. **RestAPI** and **file** only applies to Manual Tuners (Tuner listed in HDHomeRun IP)
+
+Back to [Table of Contents](table-of-contents)
  
 # XMLTV File Location
 
@@ -58,11 +62,15 @@ Option is active if *XMLTV Mode = file*
 
 Generate (using mx2xml or zap2xml) and save the xmltv.xml data to a location on the computer (eg. C:\HDHRViewer\xmltv.xml).
 
+Back to [Table of Contents](table-of-contents)
+
 # XMLTV API URL
 
 **Default option**: http://localhost:8998/programs
 
 Option is active if *XMLTV Mode = restapi*
+
+Back to [Table of Contents](table-of-contents)
 
 # XMLTV Max Listing per channel
 
@@ -77,6 +85,8 @@ Option is active if *XMLTV Mode = restapi*
 
 Maximum number of listing per channel.
 
+Back to [Table of Contents](table-of-contents)
+
 # XMLTV Match by channel
 
 **Default option:** name
@@ -86,6 +96,8 @@ Maximum number of listing per channel.
 - number
 
 Match XMLTV by channel name or number. Useful if channel name or number is different from lineup.xml.
+
+Back to [Table of Contents](table-of-contents)
 
 # Pre-Transcode (HDTC-2US only)
 
@@ -102,7 +114,38 @@ Match XMLTV by channel name or number. Useful if channel name or number is diffe
 - **internet360** - H.264 360p (progressive)
 - **internet240** - H.264 240p (progressive)
 
+Back to [Table of Contents](table-of-contents)
+
 # VideoCodec Rule/Override
 
+Allows overwriting the computed/default codec. This may be useful if HDHomeRun is reporting the wrong codec.
+
+**Default option:** default
+
+**Options:**
+- **default** - Let ***HDHRViewerV2*** decide based on HDHomeRun's ***lineup.json*** data.
+- **plex** - Let ***PlexTranscoder*** decide.
+- **h264** - H.264 / MPEG-4 AVC
+- **hvec** - H.265 / HVEC
+- **mpeg2video** - MPEG-2
+
+Back to [Table of Contents](table-of-contents)
+
 # AudioCodec Rule/Override
+
+Allows overwriting the computed codec. This may be useful if HDHomeRun is reporting the wrong codec.
+
+**Default option:** default
+
+**Options:**
+- **default** - Let ***HDHRViewerV2*** decide based on HDHomeRun's ***lineup.json*** data.
+- **plex** - Let ***PlexTranscoder*** decide.
+- **aac** - Advanced Audio Coding (AAC)
+- **aac_latm** - HE-AAC / AAC [LATM]
+- **ac3** - Dolby Digital (AC3)
+- **eac3** - Dolby Digital Plus (EAC3)
+- **mp2** - MPEG Audio Layer II (MP2)
+- **mp3** - MPEG Audio Layer III (MP3)
+
+Back to [Table of Contents](table-of-contents)
 
