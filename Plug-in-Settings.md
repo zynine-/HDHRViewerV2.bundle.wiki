@@ -13,7 +13,7 @@ Clients that can't access settings/preferences:
 - [XMLTV Match by channel](#XMLTV-Match-by-channel)
 - [Pre-Transcode (HDTC-2US only)](#Pre-Transcode-HDTC-2US-only)
 - [VideoCodec Rule/Override](#VideoCodec-RuleOverride)
-- [AudioCodec Rule/Override](#AudioCodec-RuleOverride)
+- [AudioCodec Rule/Override](#audiocodec-ruleoverride)
 
 
 # HDHomeRun IP
