@@ -6,13 +6,13 @@ Clients that can't access settings/preferences:
 
 # Table of Content
 
-- [HDHomeRun IP](#HDHomeRun-IP)
-- [XMLTV Mode (Manual Tuners Only)](#XMLTV-Mode-Manual-Tuners-Only-)
-- [XMLTV API URL](#XMLTV-API-URL)
-- [XMLTV Max Listing per channel](#XMLTV-Max-Listing-per-channel)
-- [XMLTV Match by channel](#XMLTV-Match-by-channel)
-- [Pre-Transcode (HDTC-2US only)](#Pre-Transcode-HDTC-2US-only)
-- [VideoCodec Rule/Override](#VideoCodec-RuleOverride)
+- [HDHomeRun IP](#hdhomerun-ip)
+- [XMLTV Mode (Manual Tuners Only)](#xmltv-mode-manual-tuners-only)
+- [XMLTV API URL](#xmltv-api-url)
+- [XMLTV Max Listing per channel](#xmltv-max-listing-per-channel)
+- [XMLTV Match by channel](#xmltv-match-by-channel)
+- [Pre-Transcode (HDTC-2US only)](#pre-transcode-hdtc-2us-only)
+- [VideoCodec Rule/Override](#videocodec-ruleoverride)
 - [AudioCodec Rule/Override](#audiocodec-ruleoverride)
 
 
