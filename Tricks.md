@@ -12,3 +12,7 @@ Customize Tuner Name by using ***hosts*** file method.
 
 ## HDTC-2US: Deinterlace stream
 If you don't need 1080p resolution, setting Pre-transcode to **mobile** or lower, will force HDTC-2US streams to progressive instead of interlaced.
+
+## Lowering CPU usage
+* **HDTC-2US:** Avoid using heavy transcode profile, use mobile and below.
+* Use Plex Media Server with Hardware Trancoding (1.4.0 Hardware Transcoding Preview)
