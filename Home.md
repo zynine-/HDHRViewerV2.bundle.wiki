@@ -24,12 +24,9 @@ Run install scripts included. (Limited OS)
 
 ## 2. Initial Plug-in Settings/Preferences
 
-Most Plex clients can't access the Plug-in Settings/Preferences. Use Plex/Web to configure it.
+Many Plex clients can't access the Plug-in Settings/Preferences. Use **Plex/Web** to configure it.
 
-### 0.9.x and above:
-Multiple tuners are supported, and tuners are automatically discovered. Tuners can be manually define in **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
-
-For full automatic discover (requires internet connection). 
+Starting with 0.9.0, multiple tuners are supported, and tuners are automatically discovered (requires internet connection). Tuners can be manually defined in the Plug-in Preferences/Settings **HDHomeRun IP**. You can manually list multiple tuners, with space delimited. See examples below.
 
 Set **HDHomeRun IP:** `auto`
 
