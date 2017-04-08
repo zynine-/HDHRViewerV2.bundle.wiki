@@ -13,7 +13,7 @@ Copy **HDHRViewerV2.bundle** to Plex Plug-in Directory.
 [How do I find the Plug-Ins folder?](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
 4. Make sure the directory structure looks like:
 ```
-Plugins
+Plug-ins
   |_ HDHRViewerV2.bundle
     |_ Contents
 ```
