@@ -7,10 +7,11 @@ This is the best/preferred method. **HDHR Viewer 2** can be updated easily throu
 
 ### Method 2 : Manual Installation
 Copy **HDHRViewerV2.bundle** to Plex Plug-in Directory.
+
 1. Git clone or download the [latest github copy](https://github.com/zynine-/HDHRViewerV2.bundle/archive/master.zip).
 2. Unzip and rename the folder to **HDHRViewerV2.bundle**
-3. Copy the folder to Plex Media Server plug-in folder.
-[How do I find the Plug-Ins folder?](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
+3. Copy the folder to Plex Media Server plug-in folder. [Read more: How do I find the Plug-Ins folder?](https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-)
+
 4. Make sure the directory structure looks like:
 ```
 Plug-ins
