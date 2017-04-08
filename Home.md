@@ -2,7 +2,7 @@
 
 ## **1. Installation**
 ### Method 1 : WebTools Unsupported AppStore (UAS)
-This is the best method. **HDHR Viewer 2** can be updated easily through the **[WebTools UAS](http://forums.plex.tv/discussion/126254/rel-webtools/p1)** interface.
+This is the best/preferred method. **HDHR Viewer 2** can be updated easily through the **[WebTools UAS](http://forums.plex.tv/discussion/126254/rel-webtools/p1)** interface.
 
 
 ### Method 2 : Manual Installation
