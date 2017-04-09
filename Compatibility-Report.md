@@ -1,4 +1,4 @@
-##High Compatibility
+## High Compatibility
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
 | Firefox + JWPlayer (Win10)  | PMS 1.1.4 (Win10) | [\[0\]](#0) | *[zynine](http://github.com/zynine-)*
@@ -11,7 +11,7 @@
 | Chrome + JWPlayer (Win10)  | PMS 1.1.4 (XPEnology DSM 5.2) | [\[0\]](#0) | *[zynine](http://github.com/zynine-)* |
 | Plex 4.2 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[0\]](#0) |  *[zynine](http://github.com/zynine-)*
 
-##Limited Compatibility
+## Limited Compatibility
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
 | Plex 4.32.2 (HTC M7 Android 5) | PMS 1.1.4 (Win10) | [\[1\]](#1) | *[zynine](http://github.com/zynine-)*
