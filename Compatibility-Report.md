@@ -19,7 +19,7 @@
 | OpenPHT 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[8\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
-| W10aPlex 3.2.19 | PMS 1.5.3 (Ubuntu16.10) | [\[4\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| W10AppStore Plex 3.2.19 | PMS 1.5.3 (Ubuntu16.10) | [\[4\]](#notes) | *[zynine](http://github.com/zynine-)* |
 
 ## Not Compatible
 | Client | Server | Notes | Tested By |
@@ -53,4 +53,3 @@
 | PMP | Plex Media Player |
 | PMS | Plex Media Server |
 | W10 | Windows 10 |
-| W10aPlex | Windows 10 Appstore Plex |
