@@ -10,6 +10,7 @@
 | Chrome + HTML5 (Win10)  | PMS 1.4.2 (Win10)  |  | *[zynine](http://github.com/zynine-)* |
 | Chrome + JWPlayer (Win10)  | PMS 1.1.4 (XPEnology DSM 5.2) | [\[0\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | Chromium57 (Ubuntu16.10) | PMS 1.4.0 HTP2(Win10) | [\[5\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Firefox52 (Ubuntu16.10) | PMS 1.4.0 HTP2(Win10) | [\[5\]\[6\]] | *[zynine](http://github.com/zynine-)* |
 | Firefox52 (Win10) | PMS 1.4.0 HTP2(Win10) | | *[zynine](http://github.com/zynine-)* |
 | Plex 4.2 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[0\]](#notes) |  *[zynine](http://github.com/zynine-)*
 
