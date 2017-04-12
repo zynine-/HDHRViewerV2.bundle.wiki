@@ -4,8 +4,11 @@
 | Android: Plex5.7.2 (HTC10) | PMS 1.4.0 HTP2(W10) |  | *[zynine](http://github.com/zynine-)* |
 | Chrome57 (W10)  | PMS 1.4.0 HTP2(W10)  |  | *[zynine](http://github.com/zynine-)* |
 | Chromium57 (Ubuntu16.10) | PMS 1.4.0 HTP2(W10) | [\[5\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Edge38 (W10) | PMS 1.4.0 HTP2(W10) | | [zynine](http://github.com/zynine-)* |
 | Firefox52 (Ubuntu16.10) | PMS 1.4.0 HTP2(W10) | [\[5\]\[6\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | Firefox52 (W10) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
+| IE11.0 (W10) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
+| IE11.953 (W10) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
 | iOS: Plex4.4 (iPad2 iOS9) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
 | W10 Plex3.2.19 | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
 
@@ -13,7 +16,6 @@
 ## Limited Compatibility
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
-| MostClients | PMS 0.9.17-1.3.x | [\[0\]](#notes) | *[zynine](http://github.com/zynine-)*
 | OpenPHT 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[8\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
