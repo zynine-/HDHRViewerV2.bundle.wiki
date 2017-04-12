@@ -20,17 +20,11 @@
 | Chrome + HTML5 (Win10) | PMS 1.1.4 (Win10)  | [\[3\]](#notes) | *[zynine](http://github.com/zynine-)* |
 | Chrome + HTML5 (Win10) | PMS 1.1.4 (XPEnology DSM 5.2) | [\[3\]](#notes) | *[zynine](http://github.com/zynine-)*
 | Plex 4.4 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[4\]](#notes) | *[zynine](http://github.com/zynine-)*
+| PMP 1.5.0 (Win10) | PMS 1.4.0 HTP2(Win10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
 
 ## Not Compatible
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
-| Firefox + HTML5 (Win10) | PMS 1.1.4 (Win10) | [\[2\]](#notes) | *[zynine](http://github.com/zynine-)*
-| Firefox (Ubuntu 16.04 64-bit) | PMS 1.4.2 (Win10) |  | *[zynine](http://github.com/zynine-)*
-| PMP 1.5.0 (Win10) | PMS 1.4.0 HTP2(Win10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
-
-
-- Firefox (Linux)
-
 
 ## Notes
 
