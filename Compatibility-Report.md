@@ -1,19 +1,23 @@
 ## High Compatibility
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
-| Android: Plex5.7.2 (HTC10) | PMS 1.4.0 HTP2(Win10) |  | *[zynine](http://github.com/zynine-)* |
-| Chrome57 (Win10)  | PMS 1.4.0 HTP2(Win10)  |  | *[zynine](http://github.com/zynine-)* |
-| Chromium57 (Ubuntu16.10) | PMS 1.4.0 HTP2(Win10) | [\[5\]](#notes) | *[zynine](http://github.com/zynine-)* |
-| Firefox52 (Ubuntu16.10) | PMS 1.4.0 HTP2(Win10) | [\[5\]\[6\]](#notes) | *[zynine](http://github.com/zynine-)* |
-| Firefox52 (Win10) | PMS 1.4.0 HTP2(Win10) | | *[zynine](http://github.com/zynine-)* |
-| iOS: Plex4.4 (iPad2 iOS9) | PMS 1.4.0 HTP2(Win10) | | *[zynine](http://github.com/zynine-)* |
+| Android: Plex5.7.2 (HTC10) | PMS 1.4.0 HTP2(W10) |  | *[zynine](http://github.com/zynine-)* |
+| Chrome57 (W10)  | PMS 1.4.0 HTP2(W10)  |  | *[zynine](http://github.com/zynine-)* |
+| Chromium57 (Ubuntu16.10) | PMS 1.4.0 HTP2(W10) | [\[5\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Firefox52 (Ubuntu16.10) | PMS 1.4.0 HTP2(W10) | [\[5\]\[6\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Firefox52 (W10) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
+| iOS: Plex4.4 (iPad2 iOS9) | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
+| W10 Plex3.2.19 | PMS 1.4.0 HTP2(W10) | | *[zynine](http://github.com/zynine-)* |
 
 
 ## Limited Compatibility
 | Client | Server | Notes | Tested By |
 | --- | --- | --- | --- |
 | MostClients | PMS 0.9.17-1.3.x | [\[0\]](#notes) | *[zynine](http://github.com/zynine-)*
-| PMP 1.5.0 (Win10) | PMS 1.4.0 HTP2(Win10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| OpenPHT 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[8\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| PMP 1.5.0 (W10) | PMS 1.4.0 HTP2(W10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| W10aPlex 3.2.19 | PMS 1.5.3 (Ubuntu16.10) | [\[4\]](#notes) | *[zynine](http://github.com/zynine-)* |
 
 ## Not Compatible
 | Client | Server | Notes | Tested By |
@@ -30,7 +34,7 @@
 
 **[3]:** Slow loading time with video quality is set too low
 
-**[4]:** iOS Client issue, tempfix in HDHR ViewerV2 0.8.1
+**[4]:** https://github.com/zynine-/HDHRViewerV2.bundle/issues/57
 
 **[5]:** Adobe Flash plugin to be installed manually for FlashPlayer.
 
@@ -38,9 +42,13 @@
 
 **[7]:** Can't transcode/stream to remote clients.
 
+**[8]:** Enable **Force Transcode** in client settings to transcode/stream.
+
 ## Acronym
 | Acronym | Definition|
 | --- | --- |
 | HTP2 | Hardware Transcoding Preview 2 |
 | PMP | Plex Media Player |
 | PMS | Plex Media Server |
+| W10 | Windows 10 |
+| W10aPlex | Windows 10 Appstore Plex |
