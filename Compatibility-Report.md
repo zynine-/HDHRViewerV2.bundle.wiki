@@ -26,6 +26,7 @@
 | --- | --- | --- | --- |
 | Firefox + HTML5 (Win10) | PMS 1.1.4 (Win10) | [\[2\]](#notes) | *[zynine](http://github.com/zynine-)*
 | Firefox (Ubuntu 16.04 64-bit) | PMS 1.4.2 (Win10) |  | *[zynine](http://github.com/zynine-)*
+| PMP 1.5.0 (Win10) | PMS 1.4.0 HTP2(Win10) | [\[7\]](#notes) | *[zynine](http://github.com/zynine-)* |
 
 
 - Firefox (Linux)
@@ -47,3 +48,5 @@
 **[5]:** Adobe Flash plugin to be installed manually for FlashPlayer.
 
 **[6]:** Codecs to be installed manually for HTML5 player.
+
+**[7]:** No transcoding available. Can't transcode to remote clients.
