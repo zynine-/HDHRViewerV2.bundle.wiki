@@ -46,5 +46,8 @@
 **[7]:** Can't transcode/stream to remote clients.
 
 ## Acronym
-
-**HTP2** = Hardware Transcoding Preview 2
+| Acronym | Definition|
+| --- | --- |
+| HTP2 | Hardware Transcoding Preview 2 |
+| PMP | Plex Media Player |
+| PMS | Plex Media Server |
