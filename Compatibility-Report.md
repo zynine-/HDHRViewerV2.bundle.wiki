@@ -9,6 +9,8 @@
 | Chrome + JWPlayer (Win10)  | PMS 1.4.2 (Win10)  |  | *[zynine](http://github.com/zynine-)* |
 | Chrome + HTML5 (Win10)  | PMS 1.4.2 (Win10)  |  | *[zynine](http://github.com/zynine-)* |
 | Chrome + JWPlayer (Win10)  | PMS 1.1.4 (XPEnology DSM 5.2) | [\[0\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Chromium57 (Ubuntu16.10) | PMS 1.4.0 HTP2(Win10) | [\[5\]](#notes) | *[zynine](http://github.com/zynine-)* |
+| Firefox52 (Win10) | PMS 1.4.0 HTP2(Win10) | | *[zynine](http://github.com/zynine-)* |
 | Plex 4.2 (iPad 2 iOS 9) | PMS 1.1.4 (Win10) | [\[0\]](#notes) |  *[zynine](http://github.com/zynine-)*
 
 ## Limited Compatibility
@@ -41,3 +43,7 @@
 **[3]:** Slow loading time with video quality is set too low
 
 **[4]:** iOS Client issue, tempfix in HDHR ViewerV2 0.8.1
+
+**[5]:** Adobe Flash plugin to be installed manually for FlashPlayer.
+
+**[6]:** Codecs to be installed manually for HTML5 player.
