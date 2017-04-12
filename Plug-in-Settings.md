@@ -34,23 +34,15 @@ Back to [Table of Contents](table-of-contents)
 
 **Option**
 
-- disable
+- **disable** - No channel guide data.
 
-  No channel guide.
+- **restapi** - XMLTV file created using [mc2xml](http://mc2xml.awardspace.info/) or [zap2xml](http://zap2xml.awardspace.info/) paired with [Channel-Guide-App](http://hdhrviewer.zynine.net/hdhrviewerv2-initial-setup/xmltv-zap2xml/) required.
 
-- restapi
+- **file** - XMLTV file created using [mc2xml](http://mc2xml.awardspace.info/) or [zap2xml](http://zap2xml.awardspace.info/).  
 
-  Requires a xmltv file created using [mc2xml](http://mc2xml.awardspace.info/) or [zap2xml](http://zap2xml.awardspace.info/).  [Channel-Guide-App](http://hdhrviewer.zynine.net/hdhrviewerv2-initial-setup/xmltv-zap2xml/) required.
+- **hdhomerun** - Guide data from SiliconDust server/service. May require latest HDHomeRun firmware. May not support all regions.
 
-- file
-
-  Requires a xmltv file created using [mc2xml](http://mc2xml.awardspace.info/) or [zap2xml](http://zap2xml.awardspace.info/).  
-
-- hdhomerun
-
-  Automatically pulls 4hr of guide data from SiliconDust server/service. May require latest HDHomeRun firmware. May not support all regions.
-
-**disable** applies to all tuners. **RestAPI** and **file** only applies to Manual Tuners (Tuner listed in HDHomeRun IP)
+**disable** applies to all tuners. **restapi** and **file** only applies to Manual Tuners (Tuner manually listed in **[HDHomeRun IP](#hdhomerun-ip)**)
 
 Back to [Table of Contents](table-of-contents)
  
@@ -95,7 +87,7 @@ Back to [Table of Contents](table-of-contents)
 - name
 - number
 
-Match XMLTV by channel name or number. Useful if channel name or number is different from lineup.xml.
+Match XMLTV by channel name or number. Useful if channel name or number is different from lineup.xml. Not applicable when **XMLTV Mode=hdhomerun** guide data.
 
 Back to [Table of Contents](table-of-contents)
 
