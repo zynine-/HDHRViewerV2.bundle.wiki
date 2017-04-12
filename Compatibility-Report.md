@@ -44,3 +44,7 @@
 **[6]:** Codecs to be installed manually for HTML5 player.
 
 **[7]:** Can't transcode/stream to remote clients.
+
+## Acronym
+
+**HTP2** = Hardware Transcoding Preview 2
