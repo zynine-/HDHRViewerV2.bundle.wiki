@@ -43,4 +43,4 @@
 
 **[6]:** Codecs to be installed manually for HTML5 player.
 
-**[7]:** No transcoding available. Can't transcode/stream to remote clients.
+**[7]:** Can't transcode/stream to remote clients.
